@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q Islamiyat-android.zip
+      - run: ls -la && unzip -q -o "$(ls *.zip | head -n1)" && ls -la
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
